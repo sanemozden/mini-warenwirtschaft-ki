@@ -1,0 +1,6 @@
+pandas
+numpy
+pyodbc
+streamlit
+plotly
+google-genai
